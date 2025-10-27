@@ -1,0 +1,20 @@
+:root { --header: #0b3d91; --muted: #666; --bg: #f5f7fb; }
+*{box-sizing:border-box}
+body,html,#root{height:100%;margin:0;font-family:Inter,Arial,Helvetica,sans-serif}
+.app-root{display:flex;flex-direction:column;height:100vh;background:var(--bg)}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--header);color:white}
+.controls{display:flex;gap:12px;align-items:center}
+.content{display:flex;flex:1;min-height:0}
+.sidebar{width:320px;background:white;padding:12px;overflow:auto;border-right:1px solid #eee}
+.map-container{flex:1;min-height:0}
+.map-wrap{position:relative;height:100%}
+.legend{position:absolute;right:8px;top:8px;background:rgba(255,255,255,0.95);padding:8px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.legend .swatch{display:inline-block;width:16px;height:12px;margin-right:8px;vertical-align:middle}
+.refresh-btn{position:absolute;left:8px;top:8px}
+.app-footer{padding:6px 12px;font-size:13px;color:var(--muted);background:#fff}
+.loading,.error{padding:20px}
+@media (max-width: 800px){
+  .sidebar{display:none}
+  .controls{font-size:14px}
+  .app-header h1{font-size:18px}
+}
