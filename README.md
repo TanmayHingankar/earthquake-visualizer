@@ -39,7 +39,7 @@ It fetches data from the [USGS Earthquake API](https://earthquake.usgs.gov/earth
 ---
 
 ### 🌐 Live Demo
-[👉 View Deployed App on CodeSandbox](YOUR_DEPLOYED_LINK_HERE)
+https://earthquake-visualizer-tau-six.vercel.app/
 
 ---
 
